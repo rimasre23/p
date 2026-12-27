@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colleges of Excellence</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"></div>
+    <div class="search-box">
+      <input type="text" placeholder="Search..." />
+    </div>
+
+    <div class="nav-buttons">
+      <a href="#" class="pill-btn">Home Page</a>
+      <a href="#enquiry-form" class="pill-btn">Trainee enquiry<br>form link</a>
+    </div>
+  </header>
+
+  <section class="course-row">
+    <img src="Course1.PNG" alt="Software Development" class="course-img" />
+    <div class="course-info">
+      <h2>SOFTWARE DEVELOPMENT LEVEL 2</h2>
+      <p>
+        The Software Development course at level 2 is an ideal first step for those
+        starting a career in Software Development.<br />
+        Complete the online form on our website. The course tutor will contact you to
+        arrange an interview.
+      </p>
+      <button class="details-btn">For more details</button>
+    </div>
+  </section>
+  <section class="bottom-grid">
+    <div class="course-row">
+      <img src="Capture2.PNG" alt="Engineering Course" class="course-img" />
+      <div class="course-info">
+        <p>
+          Engineering Course<br />
+          Level: Diploma<br />
+          Start date: 9/1/2015<br />
+          With the Tutor Y. Kalb
+        </p>
+        <button class="details-btn">For more details</button>
+      </div>
+    </div>
+
+    <div class="form-box" id="enquiry-form">
+      <form action="insert.php" method="POST">
+        <table>
+          <tr>
+            <td>First name</td>
+            <td><input type="text" name="firstname" required /></td>
+          </tr>
+          <tr>
+            <td>Last name</td>
+            <td><input type="text" name="lastname" required /></td>
+          </tr>
+          <tr>
+            <td>Date of Birth</td>
+            <td><input type="date" name="dob" required /></td>
+          </tr>
+          <tr>
+            <td>Telephone</td>
+            <td><input type="tel" name="telephone" required /></td>
+          </tr>
+          <tr>
+            <td>Email</td>
+            <td><input type="email" name="email" required /></td>
+          </tr>
+          <tr>
+            <td>Course</td>
+            <td>
+              <button type="submit" class="course-submit-btn">Get the course here</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer">
+        <div>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://x.com" target="_blank">X</a>
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+        </div>
+      </div>
+
+    <div class="footer-links">
+      <a href="#">College contact details link</a>
+      <a href="#">FAQs Link</a>
+    </div>
+  </footer>
+
+</body>
+</html>
