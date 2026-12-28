@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trainees>
+    <trainee>
+        <name>Gafar Shamoon</name>
+        <email>gafar.shamoon@cmail.sa</email>
+        <course>Java programming</course>
+        <code>SD123</code>
+    </trainee>
+    <trainee>
+        <name>Kamal Totah</name>
+        <email>kamal.totah@cmail.sa</email>
+        <course>Java programming</course>
+        <code>SD123</code>
+    </trainee>
+    <trainee>
+        <name>Zahra Fakhoury</name>
+        <email>zahra.fakhoury@cmail.sa</email>
+        <course>Java programming</course>
+        <code>SD123</code>
+    </trainee>
+</trainees>
